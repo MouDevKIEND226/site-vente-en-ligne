@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vente en ligne - Produits africains</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="zigzag-banner">
+        <span class="zigzag-text">Commandez rapidement, le meilleur avec nous</span>
+        <span class="signal"></span>
+    </div>
+    <header>
+        <div class="header-flex">
+            <img src="image/logo.png" alt="Logo Mamichic" class="logo-site">
+            <h1>Mamichic</h1>
+        </div>
+        <p class="slogan">L'élégance à portée de main</p>
+    </header>
+    <main>
+        <div class="conteneur-principal">
+            <section id="produits">
+                <!-- Les produits seront affichés ici par JavaScript -->
+            </section>
+            <aside class="aside-droite">
+                <section id="panier">
+                    <h2>Votre panier</h2>
+                    <ul id="liste-panier"></ul>
+                    <div id="total-panier" style="font-weight:bold; margin-bottom:10px;"></div>
+                    <button id="valider-commande">Valider la commande</button>
+                    <div id="contact-icons" style="margin-top: 10px;">
+                        <a href="https://wa.me/22670123456?text=Bonjour%2C%20je%20souhaite%20commander%20vos%20produits"
+                            target="_blank" title="Discuter sur WhatsApp" aria-label="WhatsApp vendeur">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp"
+                                style="width:32px;height:32px;">
+                        </a>
+                        <a href="sms:70123456" title="Envoyer un SMS" aria-label="Envoyer un SMS au vendeur">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Message-icon-green.svg"
+                                alt="SMS" style="width:32px;height:32px;">
+                        </a>
+                    </div>
+                </section>
+                <div id="commandes"></div>
+            </aside>
+        </div>
+    </main>
+    <div id="image-modal"
+        style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.8); justify-content:center; align-items:center; z-index:1000;">
+        <img id="modal-img" src="" alt="Aperçu produit"
+            style="max-width:90vw; max-height:90vh; cursor:zoom-in; transition:transform 0.2s;">
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
